@@ -782,3 +782,20 @@ a:focus-visible, button:focus-visible, .btn:focus-visible, select:focus-visible 
 .contact-info-side p[style*="opacity"] { opacity: .9 !important; }
 .brand a { white-space: nowrap; }
 @media (max-width: 768px) { .nav-menu .nav-link.active { text-decoration: none; } }
+
+/* En-tête : le nom ne doit jamais toucher ni chevaucher le menu (nov. 2026) */
+.brand { flex-shrink: 0; }
+@media (min-width: 769px) {
+    .nav-container { gap: 24px; }
+    .nav-menu { gap: 28px; }
+}
+@media (min-width: 769px) and (max-width: 1300px) {
+    .nav-menu { gap: 18px; }
+}
+@media (min-width: 769px) and (max-width: 900px) {
+    .nav-container { gap: 12px; }
+    .brand a { font-size: 1rem; }
+    .nav-menu { gap: 8px; }
+    .nav-link { font-size: .76rem; }
+    .navbar .btn { padding: 8px 12px; font-size: .76rem; }
+}
