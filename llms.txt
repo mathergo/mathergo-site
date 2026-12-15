@@ -18,6 +18,7 @@
 ## Pages principales
 
 - [Accueil](https://www.ergotherapie-montpellier.fr/)
+- [Ergothérapeute à Montpellier : cabinet, domicile et école](https://www.ergotherapie-montpellier.fr/ergotherapeute-montpellier.html)
 - [Ergothérapie pour enfants](https://www.ergotherapie-montpellier.fr/enfants.html) : écriture, DYS, TDA/H, TSA, autonomie
 - [Ergothérapie pour adultes et seniors](https://www.ergotherapie-montpellier.fr/adultes.html) : AVC, maintien à domicile, prévention des chutes, retour au travail
 - [Démarches PCO et MDPH](https://www.ergotherapie-montpellier.fr/demarches.html)
