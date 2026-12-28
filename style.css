@@ -915,3 +915,26 @@ main:focus { outline: none; }
 .avis-note { margin: 8px 0 0 4px; font-size: .78rem; color: var(--color-text-muted); max-width: 440px; }
 @media print { .avis-badge { box-shadow: none; border: 1px solid #ccc; } }
 @media (max-width: 480px) { .avis-badge { border-radius: 18px; } }
+
+/* Section avis Google de l'accueil */
+.avis-section { padding: 10px 0 70px; }
+.avis-panel { display: grid; grid-template-columns: auto 1fr; gap: 40px; align-items: center; background: var(--color-primary-dark); color: #fff; border-radius: var(--radius-card); padding: 48px 56px; box-shadow: var(--shadow-soft); }
+.avis-score { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 28px 34px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 20px; }
+.avis-score-chiffre { font-family: var(--font-title); font-weight: 600; font-size: 4.2rem; line-height: 1; color: #fff; }
+.avis-score-chiffre small { font-size: 1.6rem; opacity: .8; }
+.avis-score-etoiles { color: #F2C14E; font-size: 1.5rem; letter-spacing: 4px; line-height: 1; }
+.avis-texte h2 { color: #fff; margin-bottom: .6rem; }
+.avis-texte p { color: #fff; }
+.avis-resume { font-size: 1.15rem; margin-bottom: .5rem; }
+.avis-texte .hero-actions { margin-top: 22px; }
+.avis-texte .btn-light { background: #fff; color: var(--color-primary-dark); }
+.avis-texte .btn-ghost { border: 2px solid rgba(255,255,255,.8); color: #fff; background: transparent; }
+.avis-texte .btn-light:hover, .avis-texte .btn-ghost:hover { transform: translateY(-3px); }
+.avis-mention { margin: 18px 0 0; font-size: .82rem; opacity: .85; }
+.avis-mention a { color: #fff; text-decoration: underline; }
+@media (max-width: 768px) {
+    .avis-panel { grid-template-columns: 1fr; gap: 24px; padding: 32px 22px; text-align: center; }
+    .avis-score { justify-self: center; }
+    .avis-texte .hero-actions { justify-content: center; }
+}
+@media print { .avis-panel { background: none; color: inherit; box-shadow: none; border: 1px solid #ccc; } .avis-texte h2, .avis-texte p, .avis-score-chiffre { color: inherit; } }
