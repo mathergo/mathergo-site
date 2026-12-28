@@ -21,12 +21,14 @@
     <link rel="icon" href="favicon.ico" sizes="48x48">
     <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+    <link rel="preload" href="/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Mon enfant écrit mal : quand faut-il s'inquiéter ?", "datePublished": "2026-10-25", "inLanguage": "fr", "author": {"@type": "Person", "@id": "https://www.ergotherapie-montpellier.fr/a-propos.html#matheo", "name": "Mathéo Duchemin", "jobTitle": "Ergothérapeute D.E", "url": "https://www.ergotherapie-montpellier.fr/a-propos.html"}, "mainEntityOfPage": "https://www.ergotherapie-montpellier.fr/conseil-ecriture-enfant.html", "image": "https://www.ergotherapie-montpellier.fr/matheo-portrait.jpg"}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.ergotherapie-montpellier.fr/"}, {"@type": "ListItem", "position": 2, "name": "Conseils", "item": "https://www.ergotherapie-montpellier.fr/conseils.html"}, {"@type": "ListItem", "position": 3, "name": "Mon enfant écrit mal : quand faut-il s'inquiéter ?", "item": "https://www.ergotherapie-montpellier.fr/conseil-ecriture-enfant.html"}]}</script>
 </head>
 <body>
+    <a href="#contenu" class="skip-link">Aller au contenu</a>
 
     <nav class="navbar">
         <div class="container nav-container">
@@ -44,13 +46,14 @@
         </div>
     </nav>
 
-    <main id="contenu">
+    <main id="contenu" tabindex="-1">
     <article class="article">
         <header class="article-header">
             <a href="conseils.html" class="article-back">← Tous les conseils</a>
             <span class="article-cat">Enfants · Écriture</span>
             <h1>Mon enfant écrit mal : quand faut-il s'inquiéter ?</h1>
-            <p class="article-meta">Par Mathéo Duchemin, ergothérapeute D.E · 5 min de lecture</p>
+            <p class="article-meta">Par Mathéo Duchemin, ergothérapeute D.E · Publié le <time datetime="2026-10-25">25 octobre 2026</time> · 5 min de lecture</p>
+            <button type="button" class="print-btn" data-print>Imprimer cet article</button>
         </header>
 
         <p class="article-lead">Il serre son crayon à s'en blanchir les doigts, se plaint d'avoir mal à la main, ou met un temps fou à recopier trois lignes. Avant de parler de paresse ou de manque d'application, il vaut la peine de regarder les choses de plus près : écrire est un geste bien plus complexe qu'il n'y paraît.</p>
@@ -100,6 +103,29 @@
             </div>
         </aside>
     </article>
+
+    <section class="section-padding related-articles">
+        <div class="container">
+            <div class="text-center" style="max-width: 700px; margin: 0 auto 40px auto;">
+                <h2 style="margin-bottom: 1rem;">À lire aussi</h2>
+            </div>
+            <div class="article-list">
+                <a class="article-card" href="conseil-ordinateur-ipad-ecole-dys.html">
+                    <span class="article-cat">Enfants · École et outils numériques</span>
+                    <h3>Ordinateur ou iPad à l'école pour un enfant dys ?</h3>
+                    <p>Quand l'envisager, pourquoi le choix entre ordinateur et tablette se fait lors du bilan, et comment le demander à l'école.</p>
+                    <span class="card-link">Lire l'article →</span>
+                </a>
+                <a class="article-card" href="conseil-tdah-devoirs.html">
+                    <span class="article-cat">Enfants · Attention et organisation</span>
+                    <h3>TDAH : comment mieux organiser les devoirs à la maison ?</h3>
+                    <p>Oublis, difficulté à démarrer, devoirs interminables : comprendre ce qui coince et 6 astuces concrètes pour des devoirs plus sereins.</p>
+                    <span class="card-link">Lire l'article →</span>
+                </a>
+            </div>
+            <p class="text-center" style="margin-top: 30px;"><a href="conseils.html" class="card-link">Tous les conseils →</a></p>
+        </div>
+    </section>
 
     <section class="section-padding">
         <div class="container">
