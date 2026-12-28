@@ -934,18 +934,19 @@ main:focus { outline: none; }
 @media (max-width: 480px) { .avis-badge { border-radius: 18px; } }
 
 /* Section avis Google de l'accueil : nuage d'extraits */
+.avis-section { background: #E3EBE1; }
 .avis-nuage { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 22px; max-width: 1040px; margin: 0 auto; }
-.avis-bulle { position: relative; margin: 0; flex: 1 1 280px; max-width: 340px; background: #fff; border-radius: var(--radius-card); padding: 30px 26px 22px; box-shadow: var(--shadow-soft); transition: transform .3s var(--ease-out), box-shadow .3s var(--ease-out); }
-.avis-bulle::before { content: '“'; position: absolute; top: -6px; left: 20px; font-family: var(--font-title); font-size: 4rem; line-height: 1; color: var(--color-primary-light); }
+.avis-bulle { position: relative; margin: 0; flex: 1 1 280px; max-width: 340px; background: #fff; border: 1px solid rgba(76,105,80,.18); border-radius: var(--radius-card); padding: 30px 26px 22px; box-shadow: 0 14px 34px -12px rgba(45,58,49,.28); transition: transform .3s var(--ease-out), box-shadow .3s var(--ease-out); }
+.avis-bulle::before { content: '“'; position: absolute; top: -6px; left: 20px; font-family: var(--font-title); font-size: 4rem; line-height: 1; color: var(--color-primary); }
 .avis-bulle:nth-child(odd) { transform: rotate(-1.2deg); }
-.avis-bulle:nth-child(even) { transform: rotate(1deg) translateY(14px); background: #F2F5EF; }
-.avis-bulle:nth-child(3n) { background: #FBF6EC; }
-.avis-bulle:hover { transform: rotate(0) translateY(-3px); box-shadow: var(--shadow-hover); }
-.avis-bulle blockquote { margin: 0 0 14px; font-size: 1rem; line-height: 1.6; color: var(--color-ink); }
-.avis-bulle figcaption { font-size: .85rem; color: var(--color-text-muted); }
-.avis-bulle figcaption::before { content: '★★★★★ '; color: #C9962E; letter-spacing: 1px; }
+.avis-bulle:nth-child(even) { transform: rotate(1deg) translateY(14px); background: #FFFDF8; }
+.avis-bulle:nth-child(3n) { background: #FFFFFF; }
+.avis-bulle:hover { transform: rotate(0) translateY(-3px); box-shadow: 0 20px 40px -12px rgba(45,58,49,.35); }
+.avis-bulle blockquote { margin: 0 0 14px; font-size: 1.02rem; line-height: 1.6; color: #1F2A22; }
+.avis-bulle figcaption { font-size: .85rem; font-weight: 600; color: #3E4A41; }
+.avis-bulle figcaption::before { content: '★★★★★ '; color: #B7811C; letter-spacing: 1px; }
 .avis-actions { justify-content: center; margin-top: 44px; }
-.avis-mention { max-width: 760px; margin: 22px auto 0; text-align: center; font-size: .8rem; color: var(--color-text-muted); }
+.avis-mention { max-width: 760px; margin: 22px auto 0; text-align: center; font-size: .8rem; color: #4A564D; }
 .avis-mention a { color: var(--color-primary-dark); }
 @media (max-width: 768px) {
     .avis-nuage { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; padding: 18px 4px 22px; margin: 0 -4px; -webkit-overflow-scrolling: touch; }
