@@ -1,4 +1,22 @@
+# Le site est ouvert à tous les robots, y compris les moteurs de recherche
+# et les assistants IA (recherche et citation des pages).
 User-agent: *
+Allow: /
+
+# Moteurs de recherche et assistants IA, cités explicitement
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://www.ergotherapie-montpellier.fr/sitemap.xml
