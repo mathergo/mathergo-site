@@ -955,3 +955,11 @@ main:focus { outline: none; }
 }
 @media (prefers-reduced-motion: reduce) { .avis-bulle { transition: none; } }
 @media print { .avis-bulle { box-shadow: none; border: 1px solid #ccc; transform: none !important; } }
+
+/* Articles : encadré « En bref », étapes numérotées, FAQ en fin d'article */
+.article-summary { margin: 28px 0 10px; }
+.article-summary h2 { font-size: 1.15rem; margin: 0 0 .6rem; }
+.article-summary .check-list { margin: .4rem 0 0; }
+.article-steps { margin: 1rem 0 1.5rem 1.4rem; padding: 0; }
+.article-steps li { font-size: 1.05rem; line-height: 1.75; margin-bottom: .8rem; padding-left: .3rem; }
+.article-faq { margin: 1rem 0 2rem; }
